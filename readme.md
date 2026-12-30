@@ -1,104 +1,38 @@
 # Game Wishlist Manager
 
-A web application for searching video games and managing a personal wishlist with filters, sorting, and theme customization.
+A web app for searching video games and saving the ones you want to a personal wishlist.
 
-**Student:** Ben Danuser  
-**Course:** Client-Side Scripting - Final Project  
-**Date:** 12/6/2025
+<!-- Screenshot: save an image as docs/screenshot.png, then replace the line below with:
+![Search results in Game Wishlist Manager](docs/screenshot.png) -->
+*Screenshot to be added.*
 
-**Live Site:** https://bendanuser9.github.io/game-wishlist-manager/  
-**GitHub Repository:** https://github.com/bendanuser9/game-wishlist-manager
+## What it does
 
----
+You search for a game by name, and the app shows matching titles with their cover image, rating, and release date. You can add any of them to a wishlist, which is saved in your browser and still there when you come back.
+
+I built this as the final project for a client-side scripting course in December 2025.
 
 ## Features
 
-- Search for games using RAWG API
-- Filter by genre and platform
+- Search for games by name
+- Filter results by genre and platform
 - Sort by name, rating, release date, or popularity
-- Add/remove games from wishlist
-- Wishlist saves full game data with images
-- Dark/light mode toggle
-- Data persists automatically
+- Add and remove wishlist games, with a check for duplicates
+- Light and dark mode, remembered between visits
 
----
+## Built with
 
-## Technologies
+- HTML, CSS, and JavaScript, with no frameworks
+- [RAWG Video Games Database API](https://rawg.io/apidocs) for game data
+- Browser local storage for the wishlist and theme
 
-- HTML5, CSS3, JavaScript
-- RAWG Video Games Database API
-- Local Storage API
-- Git/GitHub for version control
-- GitHub Pages for deployment
+## How to run it
 
----
+1. Clone or download this repository.
+2. Open `index.html` in a web browser.
 
-## How to Use
-
-1. Search for games by name
-2. Apply filters (genre, platform) and sorting
-3. Click "Add to Wishlist" to save games
-4. View saved games in "My Wishlist" tab
-5. Toggle theme with the theme button
-
----
-
-## Course Concepts Demonstrated
-
-**Core Concepts (Midterm)**
-- DOM manipulation
-- Functions and event listeners
-- Arrays and objects
-- API integration with fetch()
-- Local storage
-- Async/await
-
-**Advanced Concepts (Final)**
-- Complex API requests with multiple parameters
-- Dynamic URL building for filters and sorting
-- Enhanced data persistence
-- Git version control with commits
-- Deployment via GitHub Pages
-
----
-
-## Challenges Solved
-
-- Preventing duplicate wishlist entries
-- Saving full game data to localStorage
-- Building dynamic API URLs with filters
-- Maintaining theme consistency in dark mode
-- Learning Git workflow and deployment
-
----
-
-## Development Process
-
-**Midterm Phase:**
-- Built search and basic wishlist
-- Implemented theme toggle
-- Added localStorage persistence
-
-**Final Phase:**
-- Added genre and platform filters
-- Implemented sorting functionality
-- Enhanced wishlist with full game data
-- Set up Git version control
-- Deployed to GitHub Pages
-
----
-
-## Project Files
-
-- `index.html` - Page structure
-- `style.css` - Styling and themes
-- `script.js` - Application logic
-- `README.md` - Documentation
-
----
+There is nothing to install, but searching needs an internet connection. To use your own RAWG API key, change `API_KEY` near the top of `script.js`.
 
 ## Credits
 
-- RAWG Video Games Database API
-- Course materials and lectures
-- MDN Web Docs
+Game data and images come from [RAWG](https://rawg.io).

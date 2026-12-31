@@ -2,9 +2,7 @@
 
 A web app for searching video games and saving the ones you want to a personal wishlist.
 
-<!-- Screenshot: save an image as docs/screenshot.png, then replace the line below with:
-![Search results in Game Wishlist Manager](docs/screenshot.png) -->
-*Screenshot to be added.*
+![Search results in Game Wishlist Manager](docs/screenshot.png)
 
 ## What it does
 
